@@ -4,6 +4,8 @@ A Group Policy Object (GPO) is supposed to configure a server, and it doesn't. Y
 
 You deploy a small Active Directory environment in your own Azure subscription: a domain controller, **DC01**, and a member server, **APP01**. A script breaks Group Policy in one of five ways. Each break comes with a ticket. You investigate with the same tools admins use at work, fix the cause, and run a verifier that reports `PASS` or `FAIL`.
 
+Looking to move beyond help desk? Get early access to Jobs AI at [tryjobs.work](https://tryjobs.work).
+
 ## What you'll learn
 
 Windows applies Group Policy in a fixed order, often called **LSDOU**:
