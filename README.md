@@ -1,4 +1,4 @@
-# Lab 34 — Troubleshoot GPO precedence
+# Group Policy Precedence Lab
 
 A Group Policy Object (GPO) is supposed to configure a server, and it doesn't. Your job is to find out why and fix it, the same way you would on a real help-desk or sysadmin ticket.
 
